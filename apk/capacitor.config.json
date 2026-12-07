@@ -1,0 +1,9 @@
+{
+  "appId": "fr.almeldawy.hijab",
+  "appName": "Le Hijâb",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#f7f3ea"
+  }
+}
