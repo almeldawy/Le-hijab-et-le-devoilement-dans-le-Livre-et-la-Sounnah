@@ -1,0 +1,44 @@
+{
+  "name": "Le Hijâb et le Dévoilement — Cheikh ʿAbd al-ʿAzîz Ibn Bâz",
+  "short_name": "Le Hijâb",
+  "description": "Traduction française intégrale d'« Al-Hijâb wa as-Sufûr fî al-Kitâb wa as-Sunna », suivie d'un recueil d'épîtres.",
+  "lang": "fr",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#5a2f3d",
+  "background_color": "#f7f3ea",
+  "categories": [
+    "books",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
